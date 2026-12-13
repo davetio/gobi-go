@@ -1,0 +1,22 @@
+{
+  "name": "GOBİ GO • Dersgo",
+  "short_name": "GOBİ GO",
+  "description": "Büyük hayaller, küçük adımlar!",
+  "lang": "tr-TR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1e8f6",
+  "theme_color": "#4d21a5",
+  "icons": [
+    { "src": "./icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "./maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
